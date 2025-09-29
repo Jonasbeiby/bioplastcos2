@@ -1,4 +1,4 @@
-# bioplastcos2
+# bioplasticos
 pagina educativa
 <html>
 <head>  Bioplasticos </head>
